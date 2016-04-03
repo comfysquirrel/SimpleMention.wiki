@@ -1,3 +1,3 @@
 Welcome to the SimpleMention wiki!
 
-- [[Config]]
+[[Config]]

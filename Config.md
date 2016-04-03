@@ -4,5 +4,5 @@ Take an example sentence said by a player:
 Config value | How it affects the message
 --- | ---
 `format-handle: "&e"` | Colors `@` yellow
-`format-mention: "&l"` | Formats `jon` as bold
+`format-mention: "&l"` | Adds bold to `jon`
 `format-reset: "&f"` | Resets `how are you?` to the default chat color (white)
